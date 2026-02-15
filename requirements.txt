@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+asyncpg
+psycopg2-binary
+pydantic-settings
+faker
+tqdm
+locust
+psutil
